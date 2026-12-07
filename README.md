@@ -1,7 +1,15 @@
 CLOUD-STORAGE-CREATION-S3-AND-LAUNCHING-AN-EC2-INSTANCE-IN-AWS-
+
+
 Experiment No. 2 — Cloud Storage Creation (S3) and Launching an EC2 Instance in AWS
+
+
 Reg No:212225230215
+
+
 Name:PRAVALIKA H
+
+
 Aim:
 To create a Simple Storage Service (S3) in AWS and to launch an EC2 instance in AWS.
 
